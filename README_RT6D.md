@@ -5,7 +5,7 @@
 * **Internal MCU Flash Memory:** 256 KB (`0x08000000 – 0x0803FFFF`).
   * `0x08000000 – 0x080027FF` (first 10 KB): Factory **bootloader** (protected; never overwritten during standard updates).
   * `0x08002800 – 0x080398D3`: Main radio application **firmware** (maximum padded buffer: `251,904` bytes = `246` blocks of `1,024` bytes).
-* **External SPI Flash Memory:** **W25Q80** (1 MB) – stores channels, zones, DMR contacts, user settings (codeplug), and fonts. Flashing the main MCU firmware does not erase this chip.
+* **External SPI Flash Memory:** **DE2515 25Q256 (32 MB) – stores channels, zones, DMR contacts, user settings (codeplug), and fonts. Flashing the main MCU firmware does not erase this chip.
 * **DMR Chip Note:** This transceiver uses a separate secondary processor for DMR. The tools below are strictly for the **main MCU firmware** and must **not** be used to flash DMR baseband updates.
 
 ---
