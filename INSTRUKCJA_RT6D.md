@@ -5,7 +5,7 @@
 * **Pamięć wewnętrzna Flash MCU:** 256 KB (`0x08000000 – 0x0803FFFF`).
   * `0x08000000 – 0x080027FF` (pierwsze 10 KB): fabryczny **bootloader** (chroniony, nie jest nadpisywany podczas aktualizacji).
   * `0x08002800 – 0x080398D3`: właściwy **firmware** aplikacji radia (maksymalny bufor: `251 904` bajty = `246` bloków po `1024` bajty).
-* **Zewnętrzna pamięć SPI Flash:** **W25Q80** (1 MB) – przechowuje kanały, strefy, kontakty DMR, ustawienia użytkownika (codeplug) oraz czcionki. Aktualizacja głównego firmware'u nie kasuje jej zawartości.
+* **Zewnętrzna pamięć SPI Flash:** **DE2515 25Q256 (32 MB)** -  przechowuje kanały, strefy, kontakty DMR, ustawienia użytkownika (codeplug) oraz czcionki. Aktualizacja głównego firmware'u nie kasuje jej zawartości.
 * **Uwaga dotycząca układu DMR:** Radio posiada osobny procesor DMR. Poniższe narzędzia służą **wyłącznie** do aktualizacji głównego procesora (MCU), a nie wsadu układu DMR.
 
 ---
